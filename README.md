@@ -10,7 +10,7 @@
 
 - ⚡ Fun fact: 喜欢鼓捣没用的小项目，用 AI 写代码，实现灵光一现的想法
 
-- 🎮 三角洲行动、军棋
+- 🎮 三角洲行动、军棋、Peak
 
 - 🏫 我是 [@GDUT](https://github.com/gdut) 计算机本科毕业生，现为 [@TUM](https://github.com/tum) Asia Campus 的物流工程与管理专业在读生。
 
