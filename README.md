@@ -12,7 +12,7 @@
 
 - 🎮 三角洲行动、军棋
 
-- 🏫 我是 [@GDUT](https://github.com/gdut) 计算机本科毕业生，现为 [@TUM](https://github.com/tum) Asia Campus 的不知名专业在读生。
+- 🏫 我是 [@GDUT](https://github.com/gdut) 计算机本科毕业生，现为 [@TUM](https://github.com/tum) Asia Campus 的物流工程与管理专业在读生。
 
 ---
 
